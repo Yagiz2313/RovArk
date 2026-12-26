@@ -6,6 +6,7 @@
 .DS_Store
 *.log
 *.apk
+!downloads/RovArk-android.apk
 mobile/node_modules/
 mobile/www/
 mobile/android/.gradle/

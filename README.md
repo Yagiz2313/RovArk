@@ -40,7 +40,7 @@ Uygulama açıldığında:
    - **iPhone (Safari):** Paylaş → *Ana Ekrana Ekle*
 
 ### Yöntem B — Doğrudan Android Uygulaması (APK)
-- Hazır derlenmiş `RovArk-android.apk` dosyasını bu deponun **Releases** sayfasından indirip Android telefonuna doğrudan kurabilirsin.
+- Hazır derlenmiş imzalı APK dosyasını doğrudan indirip Android telefonuna kurabilirsin: [`downloads/RovArk-android.apk`](https://github.com/Yagiz2313/RovArk/raw/main/downloads/RovArk-android.apk)
 - Uygulama, 237 araçlık tüm kataloğu ve görselleri içinde taşır; internet veya bilgisayarın açık olması gerekmeden çevrimdışı çalışır.
 - Canlı EPA/NHTSA senkronizasyonu için uygulama içindeki **Veri Kaynakları → Mobil Uygulama Sunucu Bağlantısı** alanına bilgisayarının Wi-Fi adresini (`http://192.168.x.x:8080`) veya yayınladığın sunucu adresini yazabilirsin.
 
