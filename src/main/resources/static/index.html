@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RovArk — Otomobil Karşılaştırma ve Teknik Veri Kataloğu</title>
+  <meta name="description" content="Tüm otomobil markalarının güncel teknik verilerini, yakıt tüketimlerini, menzil değerlerini ve referans fiyat kaynaklarını yan yana karşılaştırın.">
+  <meta name="theme-color" content="#182230">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#catalog" class="brand-logo" id="logoHome" aria-label="RovArk Ana Sayfa">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-text">
+          <strong>RovArk</strong>
+          <small>Araç Karşılaştırma</small>
+        </span>
+      </a>
+
+      <div class="header-search" role="search">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+        <input
+          type="search"
+          id="globalSearch"
+          placeholder="Marka, model veya donanım ara (örn. Corolla, T10X, Tiguan, BMW 320i)"
+          autocomplete="off"
+          aria-label="Araç ara">
+        <button type="button" class="search-clear" id="searchClearBtn" aria-label="Aramayı temizle" hidden>&times;</button>
+        <div class="suggest-menu" id="suggestMenu" hidden></div>
+      </div>
+
+      <nav class="header-nav" aria-label="Ana menü">
+        <button type="button" class="nav-btn is-active" data-view="catalog">Araçlar</button>
+        <button type="button" class="nav-btn" data-view="compare">
+          Karşılaştır
+          <span class="nav-count" id="navCompareCount" hidden>0</span>
+        </button>
+        <button type="button" class="nav-btn" data-view="sync">Veri Kaynakları</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="brand-strip-wrap" id="brandStripWrap">
+    <div class="container">
+      <div class="brand-strip" id="brandStrip" role="list" aria-label="Marka kısayolları"></div>
+    </div>
+  </div>
+
+  <main class="page-main">
+    <section id="viewCatalog" class="view-section">
+      <div class="container catalog-layout">
+        <aside class="filter-sidebar" id="filterSidebar" aria-label="Araç filtreleri">
+          <div class="filter-sidebar-head">
+            <h2>Filtreler</h2>
+            <div class="filter-head-actions">
+              <button type="button" class="text-btn" id="resetFiltersBtn">Temizle</button>
+              <button type="button" class="icon-btn mobile-only" id="closeFilterDrawer" aria-label="Filtre panelini kapat">&times;</button>
+            </div>
+          </div>
+
+          <div class="filter-body">
+            <div class="filter-group">
+              <div class="filter-group-title">Marka</div>
+              <input type="text" id="brandFacetSearch" class="filter-mini-input" placeholder="Marka filtrele..." aria-label="Marka listesinde ara">
+              <div class="facet-list facet-scroll" id="facetBrands"></div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Fiyat Aralığı (TL)</div>
+              <div class="range-row">
+                <input type="number" id="filterMinPrice" class="filter-input" placeholder="Min TL" step="50000" min="0" aria-label="Minimum fiyat">
+                <span class="range-sep">-</span>
+                <input type="number" id="filterMaxPrice" class="filter-input" placeholder="Max TL" step="50000" min="0" aria-label="Maksimum fiyat">
+              </div>
+              <div class="preset-row" id="pricePresets">
+                <button type="button" class="preset-btn" data-min="" data-max="1500000">1.5M altı</button>
+                <button type="button" class="preset-btn" data-min="1500000" data-max="2500000">1.5M - 2.5M</button>
+                <button type="button" class="preset-btn" data-min="2500000" data-max="4000000">2.5M - 4M</button>
+                <button type="button" class="preset-btn" data-min="4000000" data-max="">4M+</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Kasa Tipi</div>
+              <div class="facet-list" id="facetBodies"></div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Yakıt Tipi</div>
+              <div class="facet-list" id="facetFuels"></div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Vites</div>
+              <div class="facet-list" id="facetTransmissions"></div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Çekiş</div>
+              <div class="facet-list" id="facetDrivetrains"></div>
+            </div>
+
+            <div class="filter-group">
+              <div class="filter-group-title">Model Yılı &amp; Güç</div>
+              <div class="range-row">
+                <input type="number" id="filterMinYear" class="filter-input" placeholder="Min yıl" min="2015" max="2027" aria-label="Minimum yıl">
+                <span class="range-sep">-</span>
+                <input type="number" id="filterMaxYear" class="filter-input" placeholder="Max yıl" min="2015" max="2027" aria-label="Maksimum yıl">
+              </div>
+              <label class="inline-label" for="filterMinHp">En az motor gücü</label>
+              <select id="filterMinHp" class="filter-select">
+                <option value="">Tümü</option>
+                <option value="100">100+ HP</option>
+                <option value="130">130+ HP</option>
+                <option value="150">150+ HP</option>
+                <option value="200">200+ HP</option>
+                <option value="300">300+ HP</option>
+              </select>
+            </div>
+          </div>
+        </aside>
+
+        <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+
+        <div class="catalog-content">
+          <div class="catalog-toolbar">
+            <div class="toolbar-left">
+              <button type="button" class="btn-outline mobile-only" id="openFilterDrawer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 6h16M7 12h10M10 18h4"></path>
+                </svg>
+                Filtreler
+              </button>
+              <h1 class="result-heading" id="resultCount">Araçlar yükleniyor...</h1>
+            </div>
+
+            <div class="toolbar-right">
+              <label class="sr-only" for="sortSelect">Sıralama</label>
+              <select id="sortSelect" class="toolbar-select">
+                <option value="price_asc">En Düşük Fiyat</option>
+                <option value="price_desc">En Yüksek Fiyat</option>
+                <option value="hp_desc">En Güçlü (HP)</option>
+                <option value="economy">En Düşük Yakıt Tüketimi</option>
+                <option value="range_desc">En Uzun Elektrik Menzili</option>
+                <option value="luggage_desc">En Geniş Bagaj</option>
+                <option value="year_desc">En Yeni Model Yılı</option>
+                <option value="brand_asc">Marka (A - Z)</option>
+              </select>
+
+              <div class="view-toggle" role="group" aria-label="Görünüm seçimi">
+                <button type="button" class="view-btn is-active" data-layout="grid" title="Kart görünümü" aria-label="Kart görünümü">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                </button>
+                <button type="button" class="view-btn" data-layout="list" title="Liste görünümü" aria-label="Liste görünümü">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+                </button>
+              </div>
+
+              <a href="/api/cars/export/csv" class="btn-outline export-link" download>CSV</a>
+            </div>
+          </div>
+
+          <div class="active-chips" id="activeChips" hidden></div>
+
+          <div class="catalog-grid" id="carList"></div>
+
+          <div class="pagination-bar" id="paginationBar"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="viewCompare" class="view-section" hidden>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h1>Araç Karşılaştırma</h1>
+            <p class="section-sub">En fazla 4 aracı teknik verileri ve referans fiyat kaynaklarıyla yan yana inceleyin.</p>
+          </div>
+          <div class="compare-controls">
+            <label class="diff-toggle">
+              <input type="checkbox" id="onlyDiffToggle">
+              <span>Sadece farkları göster</span>
+            </label>
+            <button type="button" class="btn-outline" id="compareBackBtn">Kataloğa Dön</button>
+            <button type="button" class="btn-outline" id="compareClearBtn">Listeyi Temizle</button>
+          </div>
+        </div>
+
+        <div class="compare-add-bar" id="compareAddBar">
+          <div class="compare-add-wrap">
+            <input type="search" id="compareAddSearch" class="filter-input" placeholder="Karşılaştırmaya araç ekle (marka veya model yazın)..." autocomplete="off">
+            <div class="suggest-menu" id="compareAddMenu" hidden></div>
+          </div>
+          <span class="compare-slot-hint" id="compareSlotHint"></span>
+        </div>
+
+        <div id="compareContent"></div>
+      </div>
+    </section>
+
+    <section id="viewSync" class="view-section" hidden>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h1>Veri Kaynakları ve Canlı Senkronizasyon</h1>
+            <p class="section-sub">Katalog verileri harici açık otomotiv veri kaynaklarından (OpenDataSoft EPA ve NHTSA vPIC) çekilerek birleştirilir.</p>
+          </div>
+          <button type="button" class="btn-outline" id="refreshStatusBtn">Durumu Yenile</button>
+        </div>
+
+        <div class="kpi-strip" id="marketKpis">
+          <div class="kpi-card"><span class="kpi-label">Katalogdaki Model</span><strong class="kpi-value" id="kpiTotalCars">-</strong></div>
+          <div class="kpi-card"><span class="kpi-label">Kayıtlı Marka</span><strong class="kpi-value" id="kpiTotalBrands">-</strong></div>
+          <div class="kpi-card"><span class="kpi-label">Fiyat Kaynağı</span><strong class="kpi-value" id="kpiTotalOffers">-</strong></div>
+          <div class="kpi-card"><span class="kpi-label">Son Güncelleme</span><strong class="kpi-value kpi-sm" id="kpiLastSync">-</strong></div>
+        </div>
+
+        <div class="sync-panels">
+          <div class="panel-card">
+            <h2>OpenDataSoft EPA Canlı Veri Çekme</h2>
+            <p class="panel-desc">47.500+ araçlık açık EPA veri setinden marka bazlı veya son model araçları çekip doğrudan RovArk veritabanına ekler.</p>
+            <form id="syncForm" class="sync-form">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="syncMakeInput">Marka (boş bırakılırsa tüm markalar)</label>
+                  <input type="text" id="syncMakeInput" class="filter-input" list="syncMakeSuggestions" placeholder="Örn. Porsche, BMW, Toyota, Honda, Ford">
+                  <datalist id="syncMakeSuggestions">
+                    <option value="BMW"></option>
+                    <option value="Mercedes-Benz"></option>
+                    <option value="Audi"></option>
+                    <option value="Toyota"></option>
+                    <option value="Volkswagen"></option>
+                    <option value="Porsche"></option>
+                    <option value="Honda"></option>
+                    <option value="Ford"></option>
+                    <option value="Volvo"></option>
+                    <option value="Mazda"></option>
+                    <option value="Tesla"></option>
+                    <option value="Kia"></option>
+                    <option value="Hyundai"></option>
+                    <option value="Subaru"></option>
+                    <option value="Lexus"></option>
+                    <option value="Chevrolet"></option>
+                  </datalist>
+                </div>
+                <div class="form-field form-field-sm">
+                  <label for="syncLimitSelect">Kayıt Sayısı</label>
+                  <select id="syncLimitSelect" class="filter-select">
+                    <option value="10">10 kayıt</option>
+                    <option value="20" selected>20 kayıt</option>
+                    <option value="35">35 kayıt</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn-primary" id="syncSubmitBtn">Veri Çek ve Kataloğa Ekle</button>
+              <div class="sync-feedback" id="syncFeedback" hidden></div>
+            </form>
+          </div>
+
+          <div class="panel-card">
+            <h2>NHTSA vPIC Resmi Model Dizini</h2>
+            <p class="panel-desc">ABD Ulusal Karayolu Trafik Güvenliği İdaresi (NHTSA) açık API üzerinden herhangi bir markanın kayıtlı tüm model adlarını sorgular.</p>
+            <form id="nhtsaForm" class="sync-form">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="nhtsaMakeInput">Marka Adı</label>
+                  <input type="text" id="nhtsaMakeInput" class="filter-input" placeholder="Örn. Toyota, Ferrari, Volvo, Honda" value="Toyota">
+                </div>
+                <div class="form-field form-field-btn">
+                  <button type="submit" class="btn-slate" id="nhtsaSubmitBtn">Modelleri Getir</button>
+                </div>
+              </div>
+            </form>
+            <div class="nhtsa-results" id="nhtsaResults">
+              <span class="muted-note">Sorgulamak istediğiniz markayı yazıp "Modelleri Getir" butonuna tıklayın.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card sync-log-panel">
+          <h2>Son Senkronizasyon Kayıtları</h2>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Kaynak</th>
+                  <th>Sorgu</th>
+                  <th>Çekilen</th>
+                  <th>Eklenen</th>
+                  <th>Durum</th>
+                  <th>Açıklama</th>
+                  <th>Zaman</th>
+                </tr>
+              </thead>
+              <tbody id="syncLogBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="compare-tray" id="compareTray" hidden>
+    <div class="container tray-inner">
+      <div class="tray-slots" id="traySlots"></div>
+      <div class="tray-actions">
+        <button type="button" class="text-btn" id="trayClearBtn">Temizle</button>
+        <button type="button" class="btn-primary" id="trayOpenCompareBtn">Karşılaştır</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="detailBrandMeta"></span>
+          <h2 id="detailTitle"></h2>
+        </div>
+        <button type="button" class="icon-btn" id="closeDetailModal" aria-label="Kapat">&times;</button>
+      </div>
+      <div class="modal-body" id="detailBody"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>RovArk</strong> — Otomobil teknik özellikleri ve referans fiyat karşılaştırma veritabanı.
+      </div>
+      <div class="footer-links">
+        <a href="/swagger-ui.html" target="_blank" rel="noopener">OpenAPI / REST API</a>
+        <a href="/api/cars/export/csv" download>CSV Dışa Aktar</a>
+        <span>Veriler bilgilendirme amaçlıdır; satış veya ilan aracılığı yapılmaz.</span>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-bottom-nav" aria-label="Mobil gezinme">
+    <button type="button" class="mnav-btn is-active" data-view="catalog">Araçlar</button>
+    <button type="button" class="mnav-btn" id="mobileFilterNavBtn">Filtre</button>
+    <button type="button" class="mnav-btn" data-view="compare">
+      Karşılaştır
+      <span class="nav-count" id="mNavCompareCount" hidden>0</span>
+    </button>
+    <button type="button" class="mnav-btn" data-view="sync">Veri</button>
+  </nav>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

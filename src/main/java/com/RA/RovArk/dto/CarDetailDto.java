@@ -1,0 +1,43 @@
+package com.RA.RovArk.dto;
+
+import java.math.BigDecimal;
+import java.time.Instant;
+import java.util.List;
+
+public record CarDetailDto(
+        Long id,
+        String slug,
+        String brand,
+        String model,
+        String trimName,
+        Integer modelYear,
+        String bodyType,
+        String segment,
+        String fuelType,
+        String transmission,
+        String drivetrain,
+        Integer engineCc,
+        Integer cylinders,
+        Integer horsepower,
+        Integer torqueNm,
+        BigDecimal zeroToHundred,
+        Integer topSpeedKmh,
+        BigDecimal fuelConsumption,
+        BigDecimal electricConsumption,
+        Integer wltpRangeKm,
+        BigDecimal batteryKwh,
+        Integer co2Gkm,
+        Integer luggageLiters,
+        Integer lengthMm,
+        Integer widthMm,
+        Integer heightMm,
+        Integer weightKg,
+        Integer ncapStars,
+        BigDecimal minPrice,
+        BigDecimal avgPrice,
+        String imageUrl,
+        String dataSource,
+        Instant updatedAt,
+        List<CarOfferDto> offers,
+        List<CarSummaryDto> similar
+) {}
