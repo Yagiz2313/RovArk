@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>RovArk — Otomobil Karşılaştırma ve Teknik Veri Kataloğu</title>
-  <meta name="description" content="Tüm otomobil markalarının güncel teknik verilerini, yakıt tüketimlerini, menzil değerlerini ve referans fiyat kaynaklarını yan yana karşılaştırın.">
-  <meta name="theme-color" content="#182230">
+  <title>ROVARK — Otomobil Karşılaştırma, Teknik Veri ve Maliyet Analizi</title>
+  <meta name="description" content="39 marka ve 237+ otomobil modelinin gerçek görselleri, teknik verileri, referans fiyat kaynakları, yan yana karşılaştırma, araç bulucu ve yakıt/kredi maliyet hesaplayıcısı.">
+  <meta name="theme-color" content="#0D3443">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="RovArk">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/images/icon-192.png">
@@ -22,9 +22,9 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#catalog" class="brand-logo" id="logoHome" aria-label="RovArk Ana Sayfa">
-        <span class="brand-mark" aria-hidden="true">R</span>
+        <img src="/images/logo-mark.png" alt="RovArk" class="brand-mark-img" width="38" height="38">
         <span class="brand-text">
-          <strong>RovArk</strong>
+          <strong>ROVARK</strong>
           <small>Araç Karşılaştırma</small>
         </span>
       </a>
@@ -50,15 +50,50 @@
           Karşılaştır
           <span class="nav-count" id="navCompareCount" hidden>0</span>
         </button>
-        <button type="button" class="nav-btn" data-view="sync">Veri Kaynakları</button>
-        <button type="button" class="nav-btn nav-btn-phone" id="openPhoneModalBtn">Telefonda Aç</button>
+        <button type="button" class="nav-btn" data-view="finder">Araç Bulucu</button>
+        <button type="button" class="nav-btn" data-view="calc">Hesapla</button>
+        <button type="button" class="nav-btn" data-view="sync">Veri</button>
       </nav>
+
+      <div class="header-tools">
+        <button type="button" class="tool-icon-btn" id="favFilterBtn" title="Favorilerim" aria-label="Favorilerim">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="tool-count" id="favCountBadge" hidden>0</span>
+        </button>
+        <button type="button" class="tool-icon-btn" id="themeToggleBtn" title="Koyu / Açık Tema" aria-label="Tema değiştir">
+          <svg id="themeIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="themeIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+        </button>
+        <button type="button" class="tool-icon-btn" id="openPhoneModalBtn" title="Telefonda Aç (QR)" aria-label="Telefonda Aç">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="6" y="2" width="12" height="20" rx="2"></rect>
+            <line x1="12" y1="18" x2="12.01" y2="18"></line>
+          </svg>
+          <span class="tool-label-wide">Telefonda Aç</span>
+        </button>
+      </div>
     </div>
   </header>
 
   <div class="brand-strip-wrap" id="brandStripWrap">
     <div class="container">
       <div class="brand-strip" id="brandStrip" role="list" aria-label="Marka kısayolları"></div>
+      <div class="quick-strip" id="quickStrip" aria-label="Hızlı filtre kısayolları">
+        <button type="button" class="quick-pill" data-quick="ev">Elektrikli</button>
+        <button type="button" class="quick-pill" data-quick="hybrid">Hibrit</button>
+        <button type="button" class="quick-pill" data-quick="suv">SUV</button>
+        <button type="button" class="quick-pill" data-quick="under15">1.5M Altı</button>
+        <button type="button" class="quick-pill" data-quick="awd">4x4</button>
+        <button type="button" class="quick-pill" data-quick="power200">200+ HP</button>
+        <button type="button" class="quick-pill" data-quick="favorites" id="quickFavPill">Favorilerim</button>
+      </div>
     </div>
   </div>
 
@@ -151,6 +186,7 @@
             </div>
 
             <div class="toolbar-right">
+              <button type="button" class="btn-outline" id="compareFavsBtn" hidden>Favorileri Karşılaştır</button>
               <label class="sr-only" for="sortSelect">Sıralama</label>
               <select id="sortSelect" class="toolbar-select">
                 <option value="price_asc">En Düşük Fiyat</option>
@@ -181,6 +217,14 @@
           <div class="catalog-grid" id="carList"></div>
 
           <div class="pagination-bar" id="paginationBar"></div>
+
+          <div class="recent-wrap" id="recentWrap" hidden>
+            <div class="recent-head">
+              <h2>Son İncelenen Araçlar</h2>
+              <button type="button" class="text-btn" id="clearRecentBtn">Temizle</button>
+            </div>
+            <div class="recent-strip" id="recentStrip"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -190,13 +234,15 @@
         <div class="section-head">
           <div>
             <h1>Araç Karşılaştırma</h1>
-            <p class="section-sub">En fazla 4 aracı teknik verileri ve referans fiyat kaynaklarıyla yan yana inceleyin.</p>
+            <p class="section-sub">En fazla 4 aracı teknik verileri, performans grafikleri ve referans fiyat kaynaklarıyla yan yana inceleyin.</p>
           </div>
           <div class="compare-controls">
             <label class="diff-toggle">
               <input type="checkbox" id="onlyDiffToggle">
               <span>Sadece farkları göster</span>
             </label>
+            <button type="button" class="btn-outline" id="compareShareBtn">Linki Kopyala</button>
+            <button type="button" class="btn-outline" id="comparePrintBtn">Yazdır / PDF</button>
             <button type="button" class="btn-outline" id="compareBackBtn">Kataloğa Dön</button>
             <button type="button" class="btn-outline" id="compareClearBtn">Listeyi Temizle</button>
           </div>
@@ -210,7 +256,186 @@
           <span class="compare-slot-hint" id="compareSlotHint"></span>
         </div>
 
+        <div id="compareCharts" hidden></div>
         <div id="compareContent"></div>
+      </div>
+    </section>
+
+    <section id="viewFinder" class="view-section" hidden>
+      <div class="container">
+        <div class="brand-hero-bar">
+          <div class="brand-hero-copy">
+            <span class="hero-kicker">ROVARK AKILLI ELEME</span>
+            <h1>Bütçe ve Kullanıma Göre Araç Bulucu</h1>
+            <p>Bütçeni ve önceliğini seç; katalogdaki tüm araçları gerçek teknik değerlere göre puanlayıp sana en uygun ilk 6 modeli çıkaralım.</p>
+          </div>
+          <div class="brand-hero-media" aria-hidden="true">
+            <img src="/images/brand-banner.jpg" alt="">
+          </div>
+        </div>
+
+        <div class="panel-card finder-panel">
+          <div class="finder-grid">
+            <div class="form-field">
+              <label for="finderBudget">Maksimum Bütçe (TL)</label>
+              <input type="number" id="finderBudget" class="filter-input" value="2200000" step="100000" min="800000" max="15000000">
+              <div class="finder-budget-pills" id="finderBudgetPills">
+                <button type="button" class="preset-btn" data-fbudget="1500000">1.5M</button>
+                <button type="button" class="preset-btn" data-fbudget="2200000">2.2M</button>
+                <button type="button" class="preset-btn" data-fbudget="3000000">3.0M</button>
+                <button type="button" class="preset-btn" data-fbudget="4500000">4.5M</button>
+                <button type="button" class="preset-btn" data-fbudget="15000000">Limitsiz</button>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="finderUsage">Kullanım Önceliği</label>
+              <select id="finderUsage" class="filter-select">
+                <option value="economy">Şehir İçi Ekonomi (Düşük Tüketim)</option>
+                <option value="family" selected>Aile ve Uzun Yol (Bagaj &amp; Güvenlik)</option>
+                <option value="ev">Elektrikli ve Uzun Menzil</option>
+                <option value="performance">Performans (Güç ve 0-100)</option>
+                <option value="offroad">4x4 ve Zorlu Yol Koşulları</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="finderBody">Kasa Tercihi</label>
+              <select id="finderBody" class="filter-select">
+                <option value="any">Fark Etmez</option>
+                <option value="suv">SUV / Crossover</option>
+                <option value="sedan">Sedan</option>
+                <option value="hatchback">Hatchback</option>
+                <option value="large">Station Wagon / MPV</option>
+                <option value="pickup">Pick-up</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="finderTrans">Şanzıman</label>
+              <select id="finderTrans" class="filter-select">
+                <option value="any">Fark Etmez</option>
+                <option value="auto" selected>Otomatik / Yarı Otomatik</option>
+                <option value="manual">Manuel</option>
+              </select>
+            </div>
+          </div>
+          <div class="finder-actions-row">
+            <span class="muted-note" id="finderSummaryNote"></span>
+            <button type="button" class="btn-primary" id="finderCompareTop3Btn">İlk 3 Öneriyi Karşılaştır</button>
+          </div>
+        </div>
+
+        <div class="finder-results" id="finderResults"></div>
+      </div>
+    </section>
+
+    <section id="viewCalc" class="view-section" hidden>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h1>Taşıt Kredisi ve Yakıt / Şarj Maliyeti Hesaplayıcı</h1>
+            <p class="section-sub">Katalogdan herhangi bir aracı seçerek aylık taksit tutarını ve iki aracın 5 yıllık yakıt/elektrik amorti farkını hesaplayın.</p>
+          </div>
+        </div>
+
+        <div class="calc-grid">
+          <div class="panel-card">
+            <h2>Taşıt Kredisi ve Taksit Hesaplayıcı</h2>
+            <p class="panel-desc">Seçilen aracın referans fiyatı otomatik doldurulur; peşinat, vade ve aylık faiz oranını değiştirebilirsin.</p>
+            <div class="calc-form">
+              <div class="form-field">
+                <label for="loanCarSelect">Katalogdan Araç Seç</label>
+                <select id="loanCarSelect" class="filter-select"></select>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="loanPriceInput">Araç Fiyatı (TL)</label>
+                  <input type="number" id="loanPriceInput" class="filter-input" step="10000" min="100000" value="1800000">
+                </div>
+                <div class="form-field form-field-sm">
+                  <label for="loanDownPct">Peşinat (%)</label>
+                  <input type="number" id="loanDownPct" class="filter-input" min="0" max="90" value="50">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="loanTermSelect">Vade (Ay)</label>
+                  <select id="loanTermSelect" class="filter-select">
+                    <option value="12">12 Ay</option>
+                    <option value="24" selected>24 Ay</option>
+                    <option value="36">36 Ay</option>
+                    <option value="48">48 Ay</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="loanRateInput">Aylık Faiz (%)</label>
+                  <input type="number" id="loanRateInput" class="filter-input" step="0.05" min="0" max="15" value="3.49">
+                </div>
+              </div>
+              <label class="diff-toggle" style="width:fit-content;">
+                <input type="checkbox" id="loanTaxToggle" checked>
+                <span>KKDF (%15) + BSMV (%15) vergi dahil hesapla</span>
+              </label>
+            </div>
+
+            <div class="calc-kpi-grid" id="loanResults">
+              <div class="calc-kpi"><span>Peşinat</span><strong id="loanDownVal">-</strong></div>
+              <div class="calc-kpi"><span>Kredi Tutarı</span><strong id="loanPrincipalVal">-</strong></div>
+              <div class="calc-kpi is-highlight"><span>Aylık Taksit</span><strong id="loanMonthlyVal">-</strong></div>
+              <div class="calc-kpi"><span>Toplam Geri Ödeme</span><strong id="loanTotalVal">-</strong></div>
+            </div>
+            <div class="calc-note" id="loanExtraNote"></div>
+          </div>
+
+          <div class="panel-card">
+            <h2>Yakıt / Elektrik Maliyeti ve 5 Yıllık Amorti</h2>
+            <p class="panel-desc">İki farklı aracı (örn. Benzinli vs Hibrit veya Elektrikli) yıllık kilometrene göre 5 yıllık toplam sahip olma maliyetiyle kıyasla.</p>
+            <div class="calc-form">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="fuelCarASelect">1. Araç</label>
+                  <select id="fuelCarASelect" class="filter-select"></select>
+                </div>
+                <div class="form-field">
+                  <label for="fuelCarBSelect">2. Araç</label>
+                  <select id="fuelCarBSelect" class="filter-select"></select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="annualKmInput">Yıllık Mesafe (km)</label>
+                  <input type="number" id="annualKmInput" class="filter-input" step="1000" min="1000" max="150000" value="15000">
+                </div>
+                <div class="form-field">
+                  <label for="homeChargePct">EV Ev Şarjı Oranı (%)</label>
+                  <input type="number" id="homeChargePct" class="filter-input" min="0" max="100" value="75">
+                </div>
+              </div>
+              <div class="energy-prices-grid">
+                <div class="form-field">
+                  <label for="priceGas">Benzin TL/L</label>
+                  <input type="number" id="priceGas" class="filter-input" step="0.5" value="47">
+                </div>
+                <div class="form-field">
+                  <label for="priceDiesel">Dizel TL/L</label>
+                  <input type="number" id="priceDiesel" class="filter-input" step="0.5" value="46">
+                </div>
+                <div class="form-field">
+                  <label for="priceLpg">LPG TL/L</label>
+                  <input type="number" id="priceLpg" class="filter-input" step="0.5" value="26">
+                </div>
+                <div class="form-field">
+                  <label for="priceHomeKwh">Ev kWh TL</label>
+                  <input type="number" id="priceHomeKwh" class="filter-input" step="0.1" value="3.2">
+                </div>
+                <div class="form-field">
+                  <label for="priceDcKwh">DC kWh TL</label>
+                  <input type="number" id="priceDcKwh" class="filter-input" step="0.5" value="11.5">
+                </div>
+              </div>
+            </div>
+
+            <div id="fuelCompareOutput"></div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -398,8 +623,9 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong>RovArk</strong> — Otomobil teknik özellikleri ve referans fiyat karşılaştırma veritabanı.
+      <div class="footer-brand-row">
+        <img src="/images/logo-mark.png" alt="RovArk" width="22" height="22" class="footer-logo-img">
+        <strong>ROVARK</strong> — Otomobil teknik özellikleri, maliyet analizi ve karşılaştırma veritabanı.
       </div>
       <div class="footer-links">
         <button type="button" class="footer-link-btn" id="footerPhoneBtn">Telefonda Aç (QR)</button>
@@ -412,11 +638,12 @@
 
   <nav class="mobile-bottom-nav" aria-label="Mobil gezinme">
     <button type="button" class="mnav-btn is-active" data-view="catalog">Araçlar</button>
-    <button type="button" class="mnav-btn" id="mobileFilterNavBtn">Filtre</button>
+    <button type="button" class="mnav-btn" data-view="finder">Bulucu</button>
     <button type="button" class="mnav-btn" data-view="compare">
-      Karşılaştır
+      Kıyasla
       <span class="nav-count" id="mNavCompareCount" hidden>0</span>
     </button>
+    <button type="button" class="mnav-btn" data-view="calc">Hesapla</button>
     <button type="button" class="mnav-btn" data-view="sync">Veri</button>
   </nav>
 

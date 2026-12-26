@@ -25,6 +25,6 @@ public record CarSearchFilter(
 
     public int safeSize() {
         if (size == null || size < 1) return 24;
-        return Math.min(size, 60);
+        return Math.min(size, 300);
     }
 }

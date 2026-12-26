@@ -1,5 +1,5 @@
-const CACHE_NAME = 'rovark-shell-v4';
-const API_CACHE = 'rovark-api-v2';
+const CACHE_NAME = 'rovark-shell-v6';
+const API_CACHE = 'rovark-api-v3';
 
 const SHELL_ASSETS = [
   '/',
@@ -10,18 +10,10 @@ const SHELL_ASSETS = [
   '/js/qr.js',
   '/favicon.svg',
   '/manifest.webmanifest',
+  '/images/logo-mark.png',
+  '/images/brand-banner.jpg',
   '/images/icon-192.png',
-  '/images/icon-512.png',
-  '/images/sedan.jpg',
-  '/images/exec-sedan.jpg',
-  '/images/suv.jpg',
-  '/images/crossover.jpg',
-  '/images/hatchback.jpg',
-  '/images/ev.jpg',
-  '/images/coupe.jpg',
-  '/images/wagon.jpg',
-  '/images/pickup.jpg',
-  '/images/mpv.jpg'
+  '/images/icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {

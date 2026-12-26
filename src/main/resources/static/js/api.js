@@ -107,10 +107,12 @@ function toSummary(car) {
     transmission: car.transmission,
     drivetrain: car.drivetrain,
     horsepower: car.horsepower,
+    zeroToHundred: car.zeroToHundred,
     fuelConsumption: car.fuelConsumption,
     electricConsumption: car.electricConsumption,
     wltpRangeKm: car.wltpRangeKm,
     luggageLiters: car.luggageLiters,
+    ncapStars: car.ncapStars,
     minPrice: car.minPrice,
     avgPrice: car.avgPrice,
     offerCount: car.offerCount,
@@ -338,6 +340,15 @@ export function fetchNhtsaModels(make) {
     throw new Error('NHTSA canlı sorgusu için aşağıdan RovArk sunucu adresini bağla.');
   }
   return request(`/api/market/nhtsa-models?make=${encodeURIComponent(make)}`);
+}
+
+export async function fetchAllCarsSummary() {
+  if (shouldUseEmbedded()) {
+    const all = await loadEmbeddedCatalog();
+    return all.map(toSummary);
+  }
+  const page = await request('/api/cars?page=0&size=300&sort=price_asc');
+  return page.content || [];
 }
 
 export function fetchAccessInfo() {

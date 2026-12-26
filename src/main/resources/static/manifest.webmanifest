@@ -7,8 +7,8 @@
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#F3F4F6",
-  "theme_color": "#182230",
+  "background_color": "#F1F5F7",
+  "theme_color": "#0D3443",
   "lang": "tr",
   "categories": ["auto", "utilities"],
   "icons": [
@@ -32,9 +32,14 @@
       "url": "/#compare"
     },
     {
-      "name": "Veri Kaynakları",
-      "short_name": "Veri",
-      "url": "/#sync"
+      "name": "Araç Bulucu",
+      "short_name": "Bulucu",
+      "url": "/#finder"
+    },
+    {
+      "name": "Kredi & Yakıt Hesapla",
+      "short_name": "Hesapla",
+      "url": "/#calc"
     }
   ]
 }
