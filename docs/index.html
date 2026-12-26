@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROVARK — Otomobil Karşılaştırma ve Maliyet Analizi</title>
+  <meta name="theme-color" content="#0D3443">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #071922;
+      color: #eaf4f8;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 680px;
+      width: 100%;
+      background: #0d2734;
+      border: 1px solid #1e4d63;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
+    }
+    .banner {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .body {
+      padding: 24px 28px 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      letter-spacing: 0.08em;
+    }
+    p {
+      margin: 0 0 20px;
+      color: #b4cfd9;
+      font-size: 14.5px;
+      line-height: 1.55;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    a {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 16px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .btn-primary {
+      background: #1c7896;
+      color: #ffffff;
+    }
+    .btn-outline {
+      border: 1px solid #2d6a85;
+      color: #d8edf5;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img class="banner" src="screenshots/00-rovark-marka-afisi.jpg" alt="ROVARK">
+    <div class="body">
+      <h1>ROVARK</h1>
+      <p>39 marka ve 237+ otomobil modelinin teknik verilerini, yan yana karşılaştırma grafiklerini, bütçe tabanlı araç bulucuyu ve taşıt kredisi / 5 yıllık yakıt-EV maliyet hesaplayıcısını sunan açık kaynak uygulama.</p>
+      <div class="links">
+        <a class="btn-primary" href="privacy-policy.html">Gizlilik Politikası</a>
+        <a class="btn-outline" href="https://github.com/Yagiz2313/RovArk">GitHub Deposu</a>
+        <a class="btn-outline" href="https://github.com/Yagiz2313/RovArk/raw/main/downloads/RovArk-android.apk">Android APK İndir</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
