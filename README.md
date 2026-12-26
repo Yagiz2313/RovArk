@@ -79,7 +79,6 @@ Uygulama açıldığında:
 - Hazır derlenmiş imzalı APK dosyasını doğrudan indirip Android telefonuna kurabilirsin (önceki sürümün üzerine doğrudan güncelleme olarak kurulur): [`downloads/RovArk-android.apk`](https://github.com/Yagiz2313/RovArk/raw/main/downloads/RovArk-android.apk)
 - Uygulama, 237 araçlık tüm kataloğu ve gerçek araç görsellerini içinde taşır; internet veya bilgisayarın açık olması gerekmeden çevrimdışı çalışır.
 - Canlı EPA/NHTSA senkronizasyonu için uygulama içindeki **Veri → Mobil Uygulama Sunucu Bağlantısı** alanına bilgisayarının Wi-Fi adresini (`http://192.168.x.x:8080`) veya yayınladığın sunucu adresini yazabilirsin.
-- **Google Play Store'a yüklemek için:** Hazır mağaza görselleri, gizlilik politikası ve imzalı `.aab` üretim rehberi [`docs/play-store/PLAY_STORE_REHBERI.md`](docs/play-store/PLAY_STORE_REHBERI.md) içinde bulunur.
 
 ### Android / iOS Paketini Kendin Derlemek İçin (`mobile/`)
 ```bash
