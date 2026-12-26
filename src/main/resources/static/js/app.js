@@ -1,14 +1,22 @@
 import {
+  exportCsvFile,
+  fetchAccessInfo,
   fetchCarBySlug,
   fetchCarDetail,
   fetchComparison,
   fetchFilters,
   fetchMarketStatus,
   fetchNhtsaModels,
+  getServerBase,
+  isCapacitorApp,
   searchCars,
+  setServerBase,
   suggestCars,
   syncExternalMarket
 } from './api.js';
+import { renderQrSvg } from './qr.js';
+
+let deferredInstallPrompt = null;
 
 const STORAGE_COMPARE_KEY = 'rovark_compare_ids';
 const STORAGE_LAYOUT_KEY = 'rovark_layout';
@@ -1194,8 +1202,110 @@ function bindEvents() {
   dom.detailModal.addEventListener('click', (e) => {
     if (e.target === dom.detailModal) closeDetailModal();
   });
+
+  const phoneModal = document.getElementById('phoneModal');
+  const closePhoneModal = () => {
+    phoneModal.hidden = true;
+    document.body.style.overflow = '';
+  };
+
+  async function openPhoneModal() {
+    phoneModal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    const urlInput = document.getElementById('phoneAccessUrl');
+    const qrBox = document.getElementById('phoneQrBox');
+    urlInput.value = window.location.origin;
+    qrBox.innerHTML = '<span class="muted-note">Yükleniyor...</span>';
+    try {
+      const info = await fetchAccessInfo();
+      const targetUrl = (info && info.recommendedPhoneUrl) || window.location.origin;
+      urlInput.value = targetUrl;
+      qrBox.innerHTML = renderQrSvg(targetUrl, 176);
+    } catch (_) {
+      const fallback = window.location.origin;
+      urlInput.value = fallback;
+      qrBox.innerHTML = renderQrSvg(fallback, 176);
+    }
+  }
+
+  document.getElementById('openPhoneModalBtn')?.addEventListener('click', openPhoneModal);
+  document.getElementById('footerPhoneBtn')?.addEventListener('click', openPhoneModal);
+  document.getElementById('closePhoneModal')?.addEventListener('click', closePhoneModal);
+  phoneModal?.addEventListener('click', (e) => {
+    if (e.target === phoneModal) closePhoneModal();
+  });
+
+  document.getElementById('copyPhoneUrlBtn')?.addEventListener('click', async (e) => {
+    const btn = e.currentTarget;
+    const val = document.getElementById('phoneAccessUrl').value;
+    try {
+      await navigator.clipboard.writeText(val);
+      btn.textContent = 'Kopyalandı';
+      setTimeout(() => { btn.textContent = 'Kopyala'; }, 1600);
+    } catch (_) {
+      document.getElementById('phoneAccessUrl').select();
+    }
+  });
+
+  const pwaInstallBtn = document.getElementById('pwaInstallBtn');
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+    if (pwaInstallBtn) pwaInstallBtn.hidden = false;
+  });
+
+  pwaInstallBtn?.addEventListener('click', async () => {
+    if (!deferredInstallPrompt) return;
+    deferredInstallPrompt.prompt();
+    await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    pwaInstallBtn.hidden = true;
+  });
+
+  document.getElementById('exportCsvBtn')?.addEventListener('click', () => exportCsvFile());
+  document.getElementById('footerCsvBtn')?.addEventListener('click', () => exportCsvFile());
+
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !dom.detailModal.hidden) closeDetailModal();
+    if (e.key === 'Escape') {
+      if (!dom.detailModal.hidden) closeDetailModal();
+      if (phoneModal && !phoneModal.hidden) closePhoneModal();
+    }
+  });
+
+  const serverUrlInput = document.getElementById('serverUrlInput');
+  const serverConfigFeedback = document.getElementById('serverConfigFeedback');
+  if (serverUrlInput) {
+    serverUrlInput.value = getServerBase();
+  }
+
+  document.getElementById('serverConfigForm')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const url = serverUrlInput.value.trim();
+    setServerBase(url);
+    serverConfigFeedback.hidden = false;
+    serverConfigFeedback.className = 'sync-feedback is-ok';
+    serverConfigFeedback.textContent = url
+      ? `Sunucu adresi kaydedildi (${url}). Katalog yenileniyor...`
+      : 'Varsayılan moda dönüldü. Katalog yenileniyor...';
+    try {
+      await initFilters();
+      await loadCatalog();
+      await loadMarketStatus();
+    } catch (err) {
+      serverConfigFeedback.className = 'sync-feedback is-err';
+      serverConfigFeedback.textContent = `Sunucuya ulaşılamadı: ${err.message}`;
+    }
+  });
+
+  document.getElementById('resetServerUrlBtn')?.addEventListener('click', async () => {
+    setServerBase('');
+    if (serverUrlInput) serverUrlInput.value = '';
+    serverConfigFeedback.hidden = false;
+    serverConfigFeedback.className = 'sync-feedback is-ok';
+    serverConfigFeedback.textContent = 'Varsayılan bağlantı moduna dönüldü.';
+    await initFilters();
+    await loadCatalog();
+    await loadMarketStatus();
   });
 
   // Market sync form
@@ -1294,7 +1404,7 @@ async function boot() {
   setLayout(state.layout);
   syncCompareButtons();
 
-  if ('serviceWorker' in navigator) {
+  if ('serviceWorker' in navigator && !isCapacitorApp()) {
     navigator.serviceWorker.register('/sw.js').catch(() => {});
   }
 

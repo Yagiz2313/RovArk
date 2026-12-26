@@ -1,0 +1,17 @@
+{
+  "appId": "com.ra.rovark",
+  "appName": "RovArk",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#F3F4F6"
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#F3F4F6"
+  }
+}

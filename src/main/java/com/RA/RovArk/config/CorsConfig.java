@@ -10,16 +10,18 @@ import java.util.List;
 @Configuration
 public class CorsConfig implements WebMvcConfigurer {
 
-    private final List<String> allowedOrigins;
+    private final List<String> allowedOriginPatterns;
 
-    public CorsConfig(@Value("${rovark.cors.allowed-origins:http://localhost:8080}") List<String> allowedOrigins) {
-        this.allowedOrigins = allowedOrigins;
+    public CorsConfig(
+            @Value("${rovark.cors.allowed-origin-patterns:http://localhost:*,http://127.0.0.1:*,http://192.168.*:*,capacitor://localhost,https://localhost,http://localhost}")
+            List<String> allowedOriginPatterns) {
+        this.allowedOriginPatterns = allowedOriginPatterns;
     }
 
     @Override
     public void addCorsMappings(CorsRegistry registry) {
         registry.addMapping("/api/**")
-                .allowedOrigins(allowedOrigins.toArray(String[]::new))
+                .allowedOriginPatterns(allowedOriginPatterns.toArray(String[]::new))
                 .allowedMethods("GET", "POST", "OPTIONS")
                 .allowedHeaders("Content-Type", "Accept")
                 .maxAge(3600);

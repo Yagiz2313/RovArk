@@ -2,11 +2,16 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>RovArk — Otomobil Karşılaştırma ve Teknik Veri Kataloğu</title>
   <meta name="description" content="Tüm otomobil markalarının güncel teknik verilerini, yakıt tüketimlerini, menzil değerlerini ve referans fiyat kaynaklarını yan yana karşılaştırın.">
   <meta name="theme-color" content="#182230">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="RovArk">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/images/icon-192.png">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,6 +51,7 @@
           <span class="nav-count" id="navCompareCount" hidden>0</span>
         </button>
         <button type="button" class="nav-btn" data-view="sync">Veri Kaynakları</button>
+        <button type="button" class="nav-btn nav-btn-phone" id="openPhoneModalBtn">Telefonda Aç</button>
       </nav>
     </div>
   </header>
@@ -166,7 +172,7 @@
                 </button>
               </div>
 
-              <a href="/api/cars/export/csv" class="btn-outline export-link" download>CSV</a>
+              <button type="button" id="exportCsvBtn" class="btn-outline export-link">CSV</button>
             </div>
           </div>
 
@@ -306,6 +312,26 @@
             </table>
           </div>
         </div>
+
+        <div class="panel-card server-config-panel" id="serverConfigPanel" style="margin-top:16px;">
+          <h2>Mobil Uygulama Sunucu Bağlantısı</h2>
+          <p class="panel-desc">Telefonda kurulu RovArk uygulaması dahili 237 araçlık katalogla çevrimdışı çalışır. Bilgisayarındaki veya buluttaki Spring Boot sunucusuna bağlanıp canlı EPA/NHTSA senkronizasyonu yapmak istersen adresini buraya gir.</p>
+          <form id="serverConfigForm" class="sync-form">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="serverUrlInput">RovArk Sunucu Adresi</label>
+                <input type="url" id="serverUrlInput" class="filter-input" placeholder="Örn. http://192.168.1.25:8080 veya https://rovark.onrender.com">
+              </div>
+              <div class="form-field form-field-btn">
+                <button type="submit" class="btn-slate">Kaydet</button>
+              </div>
+              <div class="form-field form-field-btn">
+                <button type="button" class="btn-outline" id="resetServerUrlBtn">Varsayılan</button>
+              </div>
+            </div>
+            <div class="sync-feedback" id="serverConfigFeedback" hidden></div>
+          </form>
+        </div>
       </div>
     </section>
   </main>
@@ -333,14 +359,52 @@
     </div>
   </div>
 
+  <div class="modal-overlay" id="phoneModal" role="dialog" aria-modal="true" aria-labelledby="phoneModalTitle" hidden>
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker">Aynı Wi-Fi ve Mobil Kurulum</span>
+          <h2 id="phoneModalTitle">Telefonda Aç veya Uygulama Olarak Kur</h2>
+        </div>
+        <button type="button" class="icon-btn" id="closePhoneModal" aria-label="Kapat">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="phone-qr-grid">
+          <div class="qr-card">
+            <div class="qr-box" id="phoneQrBox"></div>
+            <span class="muted-note">Telefon kamerasıyla okut</span>
+          </div>
+          <div class="phone-instructions">
+            <label class="inline-label" for="phoneAccessUrl" style="margin-top:0;">Yerel Ağ (Wi-Fi) Adresi</label>
+            <div class="url-copy-row">
+              <input type="text" id="phoneAccessUrl" class="filter-input" readonly>
+              <button type="button" class="btn-slate" id="copyPhoneUrlBtn">Kopyala</button>
+            </div>
+            <p class="panel-desc" style="margin-top:10px;margin-bottom:10px;">
+              Bilgisayar ve telefon aynı Wi-Fi ağındayken QR kodu okutarak RovArk'ı telefon tarayıcısında açabilirsin.
+            </p>
+            <div class="phone-install-box">
+              <button type="button" class="btn-primary" id="pwaInstallBtn" hidden>Uygulamayı Cihaza Kur</button>
+              <div class="phone-steps">
+                <div><strong>Android Chrome:</strong> Menü &rarr; <em>Ana ekrana ekle / Uygulamayı yükle</em></div>
+                <div><strong>iPhone Safari:</strong> Paylaş &rarr; <em>Ana Ekrana Ekle</em></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
         <strong>RovArk</strong> — Otomobil teknik özellikleri ve referans fiyat karşılaştırma veritabanı.
       </div>
       <div class="footer-links">
+        <button type="button" class="footer-link-btn" id="footerPhoneBtn">Telefonda Aç (QR)</button>
         <a href="/swagger-ui.html" target="_blank" rel="noopener">OpenAPI / REST API</a>
-        <a href="/api/cars/export/csv" download>CSV Dışa Aktar</a>
+        <button type="button" class="footer-link-btn" id="footerCsvBtn">CSV Dışa Aktar</button>
         <span>Veriler bilgilendirme amaçlıdır; satış veya ilan aracılığı yapılmaz.</span>
       </div>
     </div>

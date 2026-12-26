@@ -127,4 +127,13 @@ class RovArkApiTests {
                 .andExpect(jsonPath("$.totalBrands", greaterThanOrEqualTo(35)))
                 .andExpect(jsonPath("$.recentSyncs.length()", greaterThan(0)));
     }
+
+    @Test
+    void accessInfoReturnsLocalAndRecommendedUrls() throws Exception {
+        mockMvc.perform(get("/api/system/access-info"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.port", greaterThan(0)))
+                .andExpect(jsonPath("$.localUrl", containsString("http://localhost:")))
+                .andExpect(jsonPath("$.recommendedPhoneUrl", notNullValue()));
+    }
 }
