@@ -4,6 +4,29 @@ Otomobil teknik özelliklerini, yakıt tüketimlerini, elektrikli menzil değerl
 
 Kullanıcı hesabı, ilan girişi veya satıcı/alıcı akışı yoktur; uygulama yalnızca araç verilerini katalogdan ve harici açık kaynaklardan toplayıp arama, filtreleme ve 4 araca kadar yan yana karşılaştırma sunar.
 
+## Ekran ve Menü Görüntüleri
+
+### Araç Kataloğu ve Sol Filtre Menüsü
+![RovArk Araç Kataloğu](docs/screenshots/01-katalog-masaustu.png)
+
+### Araç Detayı ve Fiyat Kaynakları
+![RovArk Araç Detayı](docs/screenshots/02-arac-detay.png)
+
+### Yan Yana Araç Karşılaştırma Menüsü
+![RovArk Araç Karşılaştırma](docs/screenshots/03-karsilastirma.png)
+
+### Veri Kaynakları ve Canlı API Senkronizasyonu
+![RovArk Veri Kaynakları](docs/screenshots/04-veri-kaynaklari.png)
+
+### Telefonda Aç (QR Kod ve PWA Kurulum Menüsü)
+![RovArk Telefonda Aç QR Menüsü](docs/screenshots/05-telefonda-ac-qr.png)
+
+### Mobil Görünüm ve Mobil Filtre Menüsü
+
+| Mobil Katalog ve Alt Menü | Mobil Filtre Menüsü |
+| :---: | :---: |
+| <img src="docs/screenshots/06-mobil-gorunum.png" alt="RovArk Mobil Görünüm" width="320"> | <img src="docs/screenshots/07-mobil-filtre-menusu.png" alt="RovArk Mobil Filtre Menüsü" width="320"> |
+
 ## Özellikler
 
 - **39 marka, 237 başlangıç modeli**: Sedan, Hatchback, SUV, Crossover, Station Wagon, Coupe, MPV ve Pick-up; Benzin, Dizel, Hibrit, Plug-in Hibrit, Elektrik ve LPG.
