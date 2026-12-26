@@ -43,11 +43,12 @@ public class CatalogSeedService implements ApplicationRunner {
     @Override
     @Transactional
     public void run(ApplicationArguments args) throws Exception {
-        if (carRepository.count() > 0) {
-            return;
-        }
         ClassPathResource resource = new ClassPathResource("data/cars-catalog.json");
         if (!resource.exists()) {
+            return;
+        }
+        if (carRepository.count() > 0) {
+            refreshCatalogImages(resource);
             return;
         }
 
@@ -126,6 +127,32 @@ public class CatalogSeedService implements ApplicationRunner {
         syncLogRepository.save(seedLog);
 
         log.info("Loaded {} vehicles into RovArk catalog", batch.size());
+    }
+
+    private void refreshCatalogImages(ClassPathResource resource) throws Exception {
+        java.util.Map<String, String> imageBySlug = new java.util.HashMap<>();
+        try (InputStream in = resource.getInputStream()) {
+            JsonNode arr = objectMapper.readTree(in);
+            for (JsonNode n : arr) {
+                String slug = n.path("slug").asString("");
+                String img = n.path("imageUrl").asString("");
+                if (!slug.isEmpty() && !img.isEmpty()) {
+                    imageBySlug.put(slug, img);
+                }
+            }
+        }
+        List<Car> updated = new ArrayList<>();
+        for (Car car : carRepository.findAll()) {
+            String next = imageBySlug.get(car.getSlug());
+            if (next != null && !next.equals(car.getImageUrl())) {
+                car.setImageUrl(next);
+                updated.add(car);
+            }
+        }
+        if (!updated.isEmpty()) {
+            carRepository.saveAll(updated);
+            log.info("Updated {} vehicle images from catalog", updated.size());
+        }
     }
 
     private Integer optInt(JsonNode n, String key) {

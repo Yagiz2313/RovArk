@@ -1,5 +1,5 @@
-const CACHE_NAME = 'rovark-shell-v3';
-const API_CACHE = 'rovark-api-v1';
+const CACHE_NAME = 'rovark-shell-v4';
+const API_CACHE = 'rovark-api-v2';
 
 const SHELL_ASSETS = [
   '/',

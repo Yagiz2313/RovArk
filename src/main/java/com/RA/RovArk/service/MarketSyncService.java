@@ -254,7 +254,7 @@ public class MarketSyncService {
         car.setNcapStars(5);
         car.setMinPrice(basePrice);
         car.setAvgPrice(avgPrice);
-        car.setImageUrl(resolveImage(body, fuel, brand));
+        car.setImageUrl(resolveLiveImage(brand, displayModel, body, fuel));
         car.setDataSource("OpenDataSoft EPA");
         car.setUpdatedAt(Instant.now());
 
@@ -333,6 +333,24 @@ public class MarketSyncService {
         price += Math.max(0, year - 2022) * 85_000L;
         long rounded = Math.round(price / 5_000.0) * 5_000L;
         return BigDecimal.valueOf(rounded).setScale(2, RoundingMode.HALF_UP);
+    }
+
+    private String resolveLiveImage(String brand, String model, String body, String fuel) {
+        try {
+            String title = (brand + "_" + model).trim().replace(' ', '_');
+            URI uri = UriComponentsBuilder.fromUriString("https://en.wikipedia.org/api/rest_v1/page/summary/{title}")
+                    .buildAndExpand(title)
+                    .encode()
+                    .toUri();
+            String raw = restClient.get().uri(uri).retrieve().body(String.class);
+            String thumb = objectMapper.readTree(raw).path("thumbnail").path("source").asString("");
+            if (!thumb.isEmpty() && !thumb.toLowerCase(Locale.ROOT).endsWith(".svg.png")) {
+                return thumb;
+            }
+        } catch (Exception ignored) {
+            // fall back to local category image
+        }
+        return resolveImage(body, fuel, brand);
     }
 
     private String resolveImage(String body, String fuel, String brand) {

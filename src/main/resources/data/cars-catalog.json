@@ -28,7 +28,7 @@
     "heightMm": 1676,
     "weightKg": 1949,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/togg-t10x.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1440000,
     "offers": [
@@ -87,7 +87,7 @@
     "heightMm": 1676,
     "weightKg": 2126,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/togg-t10x.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1830000,
     "offers": [
@@ -146,7 +146,7 @@
     "heightMm": 1560,
     "weightKg": 2060,
     "ncapStars": 5,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/togg-t10f.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1890000,
     "offers": [
@@ -205,7 +205,7 @@
     "heightMm": 1497,
     "weightKg": 1230,
     "ncapStars": 4,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/fiat-egea-sedan.jpg",
     "dataSource": "RovArk Katalog",
     "price": 989000,
     "offers": [
@@ -264,7 +264,7 @@
     "heightMm": 1497,
     "weightKg": 1365,
     "ncapStars": 4,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/fiat-egea-sedan.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1385000,
     "offers": [
@@ -323,7 +323,7 @@
     "heightMm": 1556,
     "weightKg": 1390,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/fiat-egea-cross.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1510000,
     "offers": [
@@ -382,7 +382,7 @@
     "heightMm": 1495,
     "weightKg": 1355,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/fiat-egea-hatchback.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1365000,
     "offers": [
@@ -441,7 +441,7 @@
     "heightMm": 1527,
     "weightKg": 1365,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/fiat-500e.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1495000,
     "offers": [
@@ -500,7 +500,7 @@
     "heightMm": 1523,
     "weightKg": 1520,
     "ncapStars": 4,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/fiat-600e.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1580000,
     "offers": [
@@ -559,7 +559,7 @@
     "heightMm": 1796,
     "weightKg": 1545,
     "ncapStars": 4,
-    "imageUrl": "/images/mpv.jpg",
+    "imageUrl": "/images/models/fiat-doblo-combi.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1395000,
     "offers": [
@@ -618,7 +618,7 @@
     "heightMm": 1439,
     "weightKg": 1178,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/renault-clio.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1245000,
     "offers": [
@@ -677,7 +677,7 @@
     "heightMm": 1439,
     "weightKg": 1238,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/renault-clio.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1585000,
     "offers": [
@@ -736,7 +736,7 @@
     "heightMm": 1501,
     "weightKg": 1140,
     "ncapStars": 4,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/renault-taliant.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1120000,
     "offers": [
@@ -795,7 +795,7 @@
     "heightMm": 1443,
     "weightKg": 1340,
     "ncapStars": 5,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/renault-megane-sedan.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1695000,
     "offers": [
@@ -854,7 +854,7 @@
     "heightMm": 1505,
     "weightKg": 1636,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/renault-megane-e-tech.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1745000,
     "offers": [
@@ -913,7 +913,7 @@
     "heightMm": 1575,
     "weightKg": 1345,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/renault-captur.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1720000,
     "offers": [
@@ -972,7 +972,7 @@
     "heightMm": 1656,
     "weightKg": 1390,
     "ncapStars": 4,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/renault-duster.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1645000,
     "offers": [
@@ -1031,7 +1031,7 @@
     "heightMm": 1656,
     "weightKg": 1380,
     "ncapStars": 4,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/renault-duster.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1735000,
     "offers": [
@@ -1090,7 +1090,7 @@
     "heightMm": 1618,
     "weightKg": 1464,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/renault-austral.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2145000,
     "offers": [
@@ -1149,7 +1149,7 @@
     "heightMm": 1613,
     "weightKg": 1653,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/renault-rafale.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2790000,
     "offers": [
@@ -1208,7 +1208,7 @@
     "heightMm": 1838,
     "weightKg": 1610,
     "ncapStars": 4,
-    "imageUrl": "/images/mpv.jpg",
+    "imageUrl": "/images/models/renault-kangoo-multix.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1525000,
     "offers": [
@@ -1267,7 +1267,7 @@
     "heightMm": 1451,
     "weightKg": 1185,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/volkswagen-polo.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1535000,
     "offers": [
@@ -1326,7 +1326,7 @@
     "heightMm": 1483,
     "weightKg": 1342,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/volkswagen-golf.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1895000,
     "offers": [
@@ -1385,7 +1385,7 @@
     "heightMm": 1483,
     "weightKg": 1376,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/volkswagen-golf.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2290000,
     "offers": [
@@ -1444,7 +1444,7 @@
     "heightMm": 1573,
     "weightKg": 1270,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/volkswagen-t-cross.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1815000,
     "offers": [
@@ -1503,7 +1503,7 @@
     "heightMm": 1518,
     "weightKg": 1260,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/volkswagen-taigo.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1785000,
     "offers": [
@@ -1562,7 +1562,7 @@
     "heightMm": 1584,
     "weightKg": 1353,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/volkswagen-t-roc.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2240000,
     "offers": [
@@ -1621,7 +1621,7 @@
     "heightMm": 1658,
     "weightKg": 1616,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/volkswagen-tiguan.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2860000,
     "offers": [
@@ -1680,7 +1680,7 @@
     "heightMm": 1497,
     "weightKg": 1575,
     "ncapStars": 5,
-    "imageUrl": "/images/wagon.jpg",
+    "imageUrl": "/images/models/volkswagen-passat-variant.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2940000,
     "offers": [
@@ -1739,7 +1739,7 @@
     "heightMm": 1631,
     "weightKg": 1966,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/volkswagen-id-4.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1920000,
     "offers": [
@@ -1798,7 +1798,7 @@
     "heightMm": 1536,
     "weightKg": 2172,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/volkswagen-id-7.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3290000,
     "offers": [
@@ -1857,7 +1857,7 @@
     "heightMm": 1798,
     "weightKg": 1615,
     "ncapStars": 5,
-    "imageUrl": "/images/mpv.jpg",
+    "imageUrl": "/images/models/volkswagen-caddy.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1685000,
     "offers": [
@@ -1916,7 +1916,7 @@
     "heightMm": 1884,
     "weightKg": 2280,
     "ncapStars": 5,
-    "imageUrl": "/images/pickup.jpg",
+    "imageUrl": "/images/models/volkswagen-amarok.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2650000,
     "offers": [
@@ -1975,7 +1975,7 @@
     "heightMm": 1435,
     "weightKg": 1315,
     "ncapStars": 5,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/toyota-corolla.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1560000,
     "offers": [
@@ -2034,7 +2034,7 @@
     "heightMm": 1435,
     "weightKg": 1385,
     "ncapStars": 5,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/toyota-corolla.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1885000,
     "offers": [
@@ -2093,7 +2093,7 @@
     "heightMm": 1460,
     "weightKg": 1375,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/toyota-corolla-hatchback.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1920000,
     "offers": [
@@ -2152,7 +2152,7 @@
     "heightMm": 1620,
     "weightKg": 1445,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/toyota-corolla-cross.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2195000,
     "offers": [
@@ -2211,7 +2211,7 @@
     "heightMm": 1500,
     "weightKg": 1090,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/toyota-yaris.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1540000,
     "offers": [
@@ -2270,7 +2270,7 @@
     "heightMm": 1595,
     "weightKg": 1175,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/toyota-yaris-cross.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1815000,
     "offers": [
@@ -2329,7 +2329,7 @@
     "heightMm": 1564,
     "weightKg": 1430,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/toyota-c-hr.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2090000,
     "offers": [
@@ -2388,7 +2388,7 @@
     "heightMm": 1685,
     "weightKg": 1695,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/toyota-rav4.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3780000,
     "offers": [
@@ -2447,7 +2447,7 @@
     "heightMm": 1445,
     "weightKg": 1645,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/toyota-camry.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4150000,
     "offers": [
@@ -2506,7 +2506,7 @@
     "heightMm": 1935,
     "weightKg": 2410,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/toyota-land-cruiser-prado.jpg",
     "dataSource": "RovArk Katalog",
     "price": 8950000,
     "offers": [
@@ -2565,7 +2565,7 @@
     "heightMm": 1815,
     "weightKg": 2120,
     "ncapStars": 5,
-    "imageUrl": "/images/pickup.jpg",
+    "imageUrl": "/images/models/toyota-hilux.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2320000,
     "offers": [
@@ -2624,7 +2624,7 @@
     "heightMm": 1844,
     "weightKg": 1540,
     "ncapStars": 4,
-    "imageUrl": "/images/mpv.jpg",
+    "imageUrl": "/images/models/toyota-proace-city-verso.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1445000,
     "offers": [
@@ -2683,7 +2683,7 @@
     "heightMm": 1480,
     "weightKg": 1015,
     "ncapStars": 3,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/hyundai-i10.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1025000,
     "offers": [
@@ -2742,7 +2742,7 @@
     "heightMm": 1450,
     "weightKg": 1165,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/hyundai-i20.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1345000,
     "offers": [
@@ -2801,7 +2801,7 @@
     "heightMm": 1500,
     "weightKg": 1195,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/hyundai-bayon.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1465000,
     "offers": [
@@ -2860,7 +2860,7 @@
     "heightMm": 1585,
     "weightKg": 1435,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/hyundai-kona.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1980000,
     "offers": [
@@ -2919,7 +2919,7 @@
     "heightMm": 1575,
     "weightKg": 1698,
     "ncapStars": 4,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/hyundai-kona.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1845000,
     "offers": [
@@ -2978,7 +2978,7 @@
     "heightMm": 1650,
     "weightKg": 1550,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/hyundai-tucson.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2245000,
     "offers": [
@@ -3037,7 +3037,7 @@
     "heightMm": 1650,
     "weightKg": 1675,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/hyundai-tucson.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2560000,
     "offers": [
@@ -3096,7 +3096,7 @@
     "heightMm": 1770,
     "weightKg": 1995,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/hyundai-santa-fe.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4380000,
     "offers": [
@@ -3155,7 +3155,7 @@
     "heightMm": 1605,
     "weightKg": 1995,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/hyundai-ioniq-5.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2490000,
     "offers": [
@@ -3214,7 +3214,7 @@
     "heightMm": 1495,
     "weightKg": 2095,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/hyundai-ioniq-6.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2790000,
     "offers": [
@@ -3273,7 +3273,7 @@
     "heightMm": 1990,
     "weightKg": 2220,
     "ncapStars": 4,
-    "imageUrl": "/images/mpv.jpg",
+    "imageUrl": "/images/models/hyundai-staria.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2460000,
     "offers": [
@@ -3332,7 +3332,7 @@
     "heightMm": 1485,
     "weightKg": 985,
     "ncapStars": 3,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/kia-picanto.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1065000,
     "offers": [
@@ -3391,7 +3391,7 @@
     "heightMm": 1520,
     "weightKg": 1215,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/kia-stonic.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1495000,
     "offers": [
@@ -3450,7 +3450,7 @@
     "heightMm": 1447,
     "weightKg": 1320,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/kia-ceed.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1760000,
     "offers": [
@@ -3509,7 +3509,7 @@
     "heightMm": 1495,
     "weightKg": 1365,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/kia-xceed.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1890000,
     "offers": [
@@ -3568,7 +3568,7 @@
     "heightMm": 1570,
     "weightKg": 1682,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/kia-niro-ev.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1850000,
     "offers": [
@@ -3627,7 +3627,7 @@
     "heightMm": 1645,
     "weightKg": 1565,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/kia-sportage.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2290000,
     "offers": [
@@ -3686,7 +3686,7 @@
     "heightMm": 1700,
     "weightKg": 1945,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/kia-sorento.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4250000,
     "offers": [
@@ -3745,7 +3745,7 @@
     "heightMm": 1560,
     "weightKg": 1885,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/kia-ev3.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1895000,
     "offers": [
@@ -3804,7 +3804,7 @@
     "heightMm": 1550,
     "weightKg": 2115,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/kia-ev6.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3350000,
     "offers": [
@@ -3863,7 +3863,7 @@
     "heightMm": 1780,
     "weightKg": 2648,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/kia-ev9.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4950000,
     "offers": [
@@ -3922,7 +3922,7 @@
     "heightMm": 1550,
     "weightKg": 1280,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/ford-puma.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1590000,
     "offers": [
@@ -3981,7 +3981,7 @@
     "heightMm": 1452,
     "weightKg": 1390,
     "ncapStars": 5,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/ford-focus-hatchback.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1790000,
     "offers": [
@@ -4040,7 +4040,7 @@
     "heightMm": 1454,
     "weightKg": 1345,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/ford-focus-hatchback.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1845000,
     "offers": [
@@ -4099,7 +4099,7 @@
     "heightMm": 1673,
     "weightKg": 1575,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/ford-kuga.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2295000,
     "offers": [
@@ -4158,7 +4158,7 @@
     "heightMm": 1673,
     "weightKg": 1859,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/ford-kuga.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2790000,
     "offers": [
@@ -4217,7 +4217,7 @@
     "heightMm": 1630,
     "weightKg": 2090,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/ford-explorer-elektrik.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2190000,
     "offers": [
@@ -4276,7 +4276,7 @@
     "heightMm": 1624,
     "weightKg": 2182,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/ford-mustang-mach-e.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3490000,
     "offers": [
@@ -4335,7 +4335,7 @@
     "heightMm": 1884,
     "weightKg": 2290,
     "ncapStars": 5,
-    "imageUrl": "/images/pickup.jpg",
+    "imageUrl": "/images/models/ford-ranger.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2595000,
     "offers": [
@@ -4394,7 +4394,7 @@
     "heightMm": 1836,
     "weightKg": 1430,
     "ncapStars": 4,
-    "imageUrl": "/images/mpv.jpg",
+    "imageUrl": "/images/models/ford-tourneo-courier.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1390000,
     "offers": [
@@ -4453,7 +4453,7 @@
     "heightMm": 1430,
     "weightKg": 1165,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/peugeot-208.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1395000,
     "offers": [
@@ -4512,7 +4512,7 @@
     "heightMm": 1430,
     "weightKg": 1455,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/peugeot-208.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1560000,
     "offers": [
@@ -4571,7 +4571,7 @@
     "heightMm": 1550,
     "weightKg": 1280,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/peugeot-2008.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1745000,
     "offers": [
@@ -4630,7 +4630,7 @@
     "heightMm": 1550,
     "weightKg": 1550,
     "ncapStars": 4,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/peugeot-2008.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1695000,
     "offers": [
@@ -4689,7 +4689,7 @@
     "heightMm": 1441,
     "weightKg": 1375,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/peugeot-308.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1865000,
     "offers": [
@@ -4748,7 +4748,7 @@
     "heightMm": 1478,
     "weightKg": 1396,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/peugeot-408.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2195000,
     "offers": [
@@ -4807,7 +4807,7 @@
     "heightMm": 1641,
     "weightKg": 1573,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/peugeot-3008.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2285000,
     "offers": [
@@ -4866,7 +4866,7 @@
     "heightMm": 1641,
     "weightKg": 2108,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/peugeot-3008.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1980000,
     "offers": [
@@ -4925,7 +4925,7 @@
     "heightMm": 1694,
     "weightKg": 1705,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/peugeot-5008.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2690000,
     "offers": [
@@ -4984,7 +4984,7 @@
     "heightMm": 1878,
     "weightKg": 1560,
     "ncapStars": 4,
-    "imageUrl": "/images/mpv.jpg",
+    "imageUrl": "/images/models/peugeot-rifter.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1545000,
     "offers": [
@@ -5043,7 +5043,7 @@
     "heightMm": 1435,
     "weightKg": 1165,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/opel-corsa.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1375000,
     "offers": [
@@ -5102,7 +5102,7 @@
     "heightMm": 1435,
     "weightKg": 1455,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/opel-corsa.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1485000,
     "offers": [
@@ -5161,7 +5161,7 @@
     "heightMm": 1441,
     "weightKg": 1341,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/opel-astra.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1795000,
     "offers": [
@@ -5220,7 +5220,7 @@
     "heightMm": 1441,
     "weightKg": 1679,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/opel-astra.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1845000,
     "offers": [
@@ -5279,7 +5279,7 @@
     "heightMm": 1534,
     "weightKg": 1295,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/opel-mokka.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1695000,
     "offers": [
@@ -5338,7 +5338,7 @@
     "heightMm": 1635,
     "weightKg": 1344,
     "ncapStars": 4,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/opel-frontera.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1645000,
     "offers": [
@@ -5397,7 +5397,7 @@
     "heightMm": 1661,
     "weightKg": 1600,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/opel-grandland.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2245000,
     "offers": [
@@ -5456,7 +5456,7 @@
     "heightMm": 1841,
     "weightKg": 1545,
     "ncapStars": 4,
-    "imageUrl": "/images/mpv.jpg",
+    "imageUrl": "/images/models/opel-combo-life.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1465000,
     "offers": [
@@ -5515,7 +5515,7 @@
     "heightMm": 1459,
     "weightKg": 1166,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/skoda-fabia.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1445000,
     "offers": [
@@ -5574,7 +5574,7 @@
     "heightMm": 1471,
     "weightKg": 1234,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/skoda-scala.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1595000,
     "offers": [
@@ -5633,7 +5633,7 @@
     "heightMm": 1470,
     "weightKg": 1395,
     "ncapStars": 5,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/skoda-octavia.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2145000,
     "offers": [
@@ -5692,7 +5692,7 @@
     "heightMm": 1468,
     "weightKg": 1425,
     "ncapStars": 5,
-    "imageUrl": "/images/wagon.jpg",
+    "imageUrl": "/images/models/skoda-octavia-combi.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2320000,
     "offers": [
@@ -5751,7 +5751,7 @@
     "heightMm": 1481,
     "weightKg": 1559,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/skoda-superb.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2890000,
     "offers": [
@@ -5810,7 +5810,7 @@
     "heightMm": 1531,
     "weightKg": 1254,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/skoda-kamiq.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1745000,
     "offers": [
@@ -5869,7 +5869,7 @@
     "heightMm": 1603,
     "weightKg": 1414,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/skoda-karoq.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2295000,
     "offers": [
@@ -5928,7 +5928,7 @@
     "heightMm": 1659,
     "weightKg": 1665,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/skoda-kodiaq.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3190000,
     "offers": [
@@ -5987,7 +5987,7 @@
     "heightMm": 1625,
     "weightKg": 2119,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/skoda-elroq.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2180000,
     "offers": [
@@ -6046,7 +6046,7 @@
     "heightMm": 1535,
     "weightKg": 1152,
     "ncapStars": 3,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/dacia-sandero-stepway.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1185000,
     "offers": [
@@ -6105,7 +6105,7 @@
     "heightMm": 1632,
     "weightKg": 1261,
     "ncapStars": 3,
-    "imageUrl": "/images/wagon.jpg",
+    "imageUrl": "/images/models/dacia-jogger.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1345000,
     "offers": [
@@ -6164,7 +6164,7 @@
     "heightMm": 1632,
     "weightKg": 1385,
     "ncapStars": 3,
-    "imageUrl": "/images/wagon.jpg",
+    "imageUrl": "/images/models/dacia-jogger.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1595000,
     "offers": [
@@ -6223,7 +6223,7 @@
     "heightMm": 1519,
     "weightKg": 984,
     "ncapStars": 3,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/dacia-spring.jpg",
     "dataSource": "RovArk Katalog",
     "price": 915000,
     "offers": [
@@ -6282,7 +6282,7 @@
     "heightMm": 1711,
     "weightKg": 1465,
     "ncapStars": 4,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/dacia-bigster.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1980000,
     "offers": [
@@ -6341,7 +6341,7 @@
     "heightMm": 1577,
     "weightKg": 1151,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/citroen-c3.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1145000,
     "offers": [
@@ -6400,7 +6400,7 @@
     "heightMm": 1577,
     "weightKg": 1416,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/citroen-c3.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1245000,
     "offers": [
@@ -6459,7 +6459,7 @@
     "heightMm": 1660,
     "weightKg": 1350,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/citroen-c3-aircross.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1595000,
     "offers": [
@@ -6518,7 +6518,7 @@
     "heightMm": 1525,
     "weightKg": 1278,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/citroen-c4.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1645000,
     "offers": [
@@ -6577,7 +6577,7 @@
     "heightMm": 1525,
     "weightKg": 1584,
     "ncapStars": 4,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/citroen-c4.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1675000,
     "offers": [
@@ -6636,7 +6636,7 @@
     "heightMm": 1689,
     "weightKg": 1495,
     "ncapStars": 4,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/citroen-c5-aircross.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2095000,
     "offers": [
@@ -6695,7 +6695,7 @@
     "heightMm": 1844,
     "weightKg": 1540,
     "ncapStars": 4,
-    "imageUrl": "/images/mpv.jpg",
+    "imageUrl": "/images/models/citroen-berlingo.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1445000,
     "offers": [
@@ -6754,7 +6754,7 @@
     "heightMm": 1444,
     "weightKg": 1169,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/seat-ibiza.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1415000,
     "offers": [
@@ -6813,7 +6813,7 @@
     "heightMm": 1456,
     "weightKg": 1361,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/cupra-leon.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1945000,
     "offers": [
@@ -6872,7 +6872,7 @@
     "heightMm": 1537,
     "weightKg": 1221,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/seat-arona.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1645000,
     "offers": [
@@ -6931,7 +6931,7 @@
     "heightMm": 1615,
     "weightKg": 1418,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/seat-ateca.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2180000,
     "offers": [
@@ -6990,7 +6990,7 @@
     "heightMm": 1540,
     "weightKg": 1824,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/cupra-born.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1925000,
     "offers": [
@@ -7049,7 +7049,7 @@
     "heightMm": 1444,
     "weightKg": 1396,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/cupra-leon.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2245000,
     "offers": [
@@ -7108,7 +7108,7 @@
     "heightMm": 1520,
     "weightKg": 1482,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/cupra-formentor.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2495000,
     "offers": [
@@ -7167,7 +7167,7 @@
     "heightMm": 1584,
     "weightKg": 1638,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/cupra-terramar.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2890000,
     "offers": [
@@ -7226,7 +7226,7 @@
     "heightMm": 1595,
     "weightKg": 1245,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/nissan-juke.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1675000,
     "offers": [
@@ -7285,7 +7285,7 @@
     "heightMm": 1625,
     "weightKg": 1468,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/nissan-qashqai.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2220000,
     "offers": [
@@ -7344,7 +7344,7 @@
     "heightMm": 1625,
     "weightKg": 1687,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/nissan-qashqai.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2685000,
     "offers": [
@@ -7403,7 +7403,7 @@
     "heightMm": 1725,
     "weightKg": 1833,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/nissan-x-trail.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3290000,
     "offers": [
@@ -7462,7 +7462,7 @@
     "heightMm": 1467,
     "weightKg": 1140,
     "ncapStars": 4,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/honda-city.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1340000,
     "offers": [
@@ -7521,7 +7521,7 @@
     "heightMm": 1415,
     "weightKg": 1352,
     "ncapStars": 5,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/honda-civic.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1945000,
     "offers": [
@@ -7580,7 +7580,7 @@
     "heightMm": 1415,
     "weightKg": 1368,
     "ncapStars": 5,
-    "imageUrl": "/images/sedan.jpg",
+    "imageUrl": "/images/models/honda-civic.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2095000,
     "offers": [
@@ -7639,7 +7639,7 @@
     "heightMm": 1556,
     "weightKg": 1255,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/honda-jazz.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1695000,
     "offers": [
@@ -7698,7 +7698,7 @@
     "heightMm": 1582,
     "weightKg": 1380,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/honda-hr-v.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2140000,
     "offers": [
@@ -7757,7 +7757,7 @@
     "heightMm": 1620,
     "weightKg": 1604,
     "ncapStars": 4,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/honda-zr-v.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2890000,
     "offers": [
@@ -7816,7 +7816,7 @@
     "heightMm": 1684,
     "weightKg": 1816,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/honda-cr-v.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3850000,
     "offers": [
@@ -7875,7 +7875,7 @@
     "heightMm": 1588,
     "weightKg": 1444,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/chery-omoda-5-pro.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1745000,
     "offers": [
@@ -7934,7 +7934,7 @@
     "heightMm": 1696,
     "weightKg": 1538,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/chery-tiggo-7-pro-max.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1895000,
     "offers": [
@@ -7993,7 +7993,7 @@
     "heightMm": 1705,
     "weightKg": 1630,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/chery-tiggo-8-pro-max.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2145000,
     "offers": [
@@ -8052,7 +8052,7 @@
     "heightMm": 1680,
     "weightKg": 1615,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/jaecoo-j7.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1995000,
     "offers": [
@@ -8111,7 +8111,7 @@
     "heightMm": 1680,
     "weightKg": 1724,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/jaecoo-j7.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2195000,
     "offers": [
@@ -8170,7 +8170,7 @@
     "heightMm": 1577,
     "weightKg": 1175,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/leapmotor-t03.jpg",
     "dataSource": "RovArk Katalog",
     "price": 965000,
     "offers": [
@@ -8229,7 +8229,7 @@
     "heightMm": 1680,
     "weightKg": 1980,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/leapmotor-c10.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1890000,
     "offers": [
@@ -8288,7 +8288,7 @@
     "heightMm": 1570,
     "weightKg": 1658,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/byd-dolphin.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1365000,
     "offers": [
@@ -8347,7 +8347,7 @@
     "heightMm": 1615,
     "weightKg": 1750,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/byd-atto-3.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1595000,
     "offers": [
@@ -8406,7 +8406,7 @@
     "heightMm": 1670,
     "weightKg": 1940,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/byd-seal-u-dm-i.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1920000,
     "offers": [
@@ -8465,7 +8465,7 @@
     "heightMm": 1668,
     "weightKg": 2147,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/byd-seal-u-dm-i.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1925000,
     "offers": [
@@ -8524,7 +8524,7 @@
     "heightMm": 1460,
     "weightKg": 2185,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/byd-seal.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2690000,
     "offers": [
@@ -8583,7 +8583,7 @@
     "heightMm": 1495,
     "weightKg": 2250,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/byd-han.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3490000,
     "offers": [
@@ -8642,7 +8642,7 @@
     "heightMm": 1624,
     "weightKg": 1909,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/tesla-model-y.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1866000,
     "offers": [
@@ -8701,7 +8701,7 @@
     "heightMm": 1624,
     "weightKg": 1979,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/tesla-model-y.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3210000,
     "offers": [
@@ -8760,7 +8760,7 @@
     "heightMm": 1441,
     "weightKg": 1765,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/tesla-model-3.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2450000,
     "offers": [
@@ -8819,7 +8819,7 @@
     "heightMm": 1441,
     "weightKg": 1828,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/tesla-model-3.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3150000,
     "offers": [
@@ -8878,7 +8878,7 @@
     "heightMm": 1504,
     "weightKg": 1655,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/mg-mg4-electric.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1395000,
     "offers": [
@@ -8937,7 +8937,7 @@
     "heightMm": 1504,
     "weightKg": 1685,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/mg-mg4-electric.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1595000,
     "offers": [
@@ -8996,7 +8996,7 @@
     "heightMm": 1635,
     "weightKg": 1420,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/mg-zs-hybrid.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1790000,
     "offers": [
@@ -9055,7 +9055,7 @@
     "heightMm": 1664,
     "weightKg": 1580,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/mg-hs.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1995000,
     "offers": [
@@ -9114,7 +9114,7 @@
     "heightMm": 1663,
     "weightKg": 1855,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/mg-hs.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2245000,
     "offers": [
@@ -9173,7 +9173,7 @@
     "heightMm": 1495,
     "weightKg": 955,
     "ncapStars": 4,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/suzuki-swift.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1365000,
     "offers": [
@@ -9232,7 +9232,7 @@
     "heightMm": 1610,
     "weightKg": 1315,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/suzuki-vitara.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1845000,
     "offers": [
@@ -9291,7 +9291,7 @@
     "heightMm": 1585,
     "weightKg": 1330,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/suzuki-s-cross.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1945000,
     "offers": [
@@ -9350,7 +9350,7 @@
     "heightMm": 1720,
     "weightKg": 1110,
     "ncapStars": 3,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/suzuki-jimny.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1895000,
     "offers": [
@@ -9409,7 +9409,7 @@
     "heightMm": 1435,
     "weightKg": 1440,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/mazda-mazda3.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2380000,
     "offers": [
@@ -9468,7 +9468,7 @@
     "heightMm": 1540,
     "weightKg": 1455,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/mazda-cx-30.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2490000,
     "offers": [
@@ -9527,7 +9527,7 @@
     "heightMm": 1680,
     "weightKg": 2055,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/mazda-cx-60.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4350000,
     "offers": [
@@ -9586,7 +9586,7 @@
     "heightMm": 1225,
     "weightKg": 1015,
     "ncapStars": 4,
-    "imageUrl": "/images/coupe.jpg",
+    "imageUrl": "/images/models/mazda-mx-5.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2490000,
     "offers": [
@@ -9645,7 +9645,7 @@
     "heightMm": 1600,
     "weightKg": 1595,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/subaru-crosstrek.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2590000,
     "offers": [
@@ -9704,7 +9704,7 @@
     "heightMm": 1730,
     "weightKg": 1693,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/subaru-forester.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3190000,
     "offers": [
@@ -9763,7 +9763,7 @@
     "heightMm": 1650,
     "weightKg": 2035,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/subaru-solterra.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2890000,
     "offers": [
@@ -9822,7 +9822,7 @@
     "heightMm": 1439,
     "weightKg": 1157,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/mitsubishi-colt.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1265000,
     "offers": [
@@ -9881,7 +9881,7 @@
     "heightMm": 1685,
     "weightKg": 1560,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/mitsubishi-eclipse-cross.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2195000,
     "offers": [
@@ -9940,7 +9940,7 @@
     "heightMm": 1795,
     "weightKg": 2105,
     "ncapStars": 5,
-    "imageUrl": "/images/pickup.jpg",
+    "imageUrl": "/images/models/mitsubishi-l200.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2450000,
     "offers": [
@@ -9999,7 +9999,7 @@
     "heightMm": 1720,
     "weightKg": 1528,
     "ncapStars": 4,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/kgm-torres.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1895000,
     "offers": [
@@ -10058,7 +10058,7 @@
     "heightMm": 1735,
     "weightKg": 1915,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/kgm-torres-evx.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1865000,
     "offers": [
@@ -10117,7 +10117,7 @@
     "heightMm": 1885,
     "weightKg": 2195,
     "ncapStars": 4,
-    "imageUrl": "/images/pickup.jpg",
+    "imageUrl": "/images/models/kgm-musso-grand.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2190000,
     "offers": [
@@ -10176,7 +10176,7 @@
     "heightMm": 1810,
     "weightKg": 2115,
     "ncapStars": 5,
-    "imageUrl": "/images/pickup.jpg",
+    "imageUrl": "/images/models/isuzu-d-max.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2390000,
     "offers": [
@@ -10235,7 +10235,7 @@
     "heightMm": 1459,
     "weightKg": 1500,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/bmw-120.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2680000,
     "offers": [
@@ -10294,7 +10294,7 @@
     "heightMm": 1420,
     "weightKg": 1425,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/bmw-218i-gran-coupe.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2790000,
     "offers": [
@@ -10353,7 +10353,7 @@
     "heightMm": 1440,
     "weightKg": 1575,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/bmw-320i-sedan.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3680000,
     "offers": [
@@ -10412,7 +10412,7 @@
     "heightMm": 1383,
     "weightKg": 1600,
     "ncapStars": 5,
-    "imageUrl": "/images/coupe.jpg",
+    "imageUrl": "/images/models/bmw-420i-coupe.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4290000,
     "offers": [
@@ -10471,7 +10471,7 @@
     "heightMm": 1515,
     "weightKg": 1905,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/bmw-520d-xdrive.jpg",
     "dataSource": "RovArk Katalog",
     "price": 5790000,
     "offers": [
@@ -10530,7 +10530,7 @@
     "heightMm": 1448,
     "weightKg": 2125,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/bmw-i4.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3890000,
     "offers": [
@@ -10589,7 +10589,7 @@
     "heightMm": 1515,
     "weightKg": 2205,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/bmw-520d-xdrive.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4890000,
     "offers": [
@@ -10648,7 +10648,7 @@
     "heightMm": 1642,
     "weightKg": 1575,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/bmw-x1.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3290000,
     "offers": [
@@ -10707,7 +10707,7 @@
     "heightMm": 1616,
     "weightKg": 1940,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/bmw-x1.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2890000,
     "offers": [
@@ -10766,7 +10766,7 @@
     "heightMm": 1660,
     "weightKg": 1930,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/bmw-x3.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4950000,
     "offers": [
@@ -10825,7 +10825,7 @@
     "heightMm": 1765,
     "weightKg": 2295,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/bmw-x5.jpg",
     "dataSource": "RovArk Katalog",
     "price": 9250000,
     "offers": [
@@ -10884,7 +10884,7 @@
     "heightMm": 1446,
     "weightKg": 1450,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/mercedes-benz-a-200-sedan.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2840000,
     "offers": [
@@ -10943,7 +10943,7 @@
     "heightMm": 1439,
     "weightKg": 1485,
     "ncapStars": 5,
-    "imageUrl": "/images/coupe.jpg",
+    "imageUrl": "/images/models/mercedes-benz-cla-200.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3190000,
     "offers": [
@@ -11002,7 +11002,7 @@
     "heightMm": 1437,
     "weightKg": 1715,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/mercedes-benz-c-200-4matic.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4290000,
     "offers": [
@@ -11061,7 +11061,7 @@
     "heightMm": 1468,
     "weightKg": 1795,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/mercedes-benz-e-180.jpg",
     "dataSource": "RovArk Katalog",
     "price": 5150000,
     "offers": [
@@ -11120,7 +11120,7 @@
     "heightMm": 1468,
     "weightKg": 1965,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/mercedes-benz-e-180.jpg",
     "dataSource": "RovArk Katalog",
     "price": 6450000,
     "offers": [
@@ -11179,7 +11179,7 @@
     "heightMm": 1503,
     "weightKg": 2245,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/mercedes-benz-s-450-d-4matic.jpg",
     "dataSource": "RovArk Katalog",
     "price": 12850000,
     "offers": [
@@ -11238,7 +11238,7 @@
     "heightMm": 1616,
     "weightKg": 1570,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/mercedes-benz-gla-200.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3190000,
     "offers": [
@@ -11297,7 +11297,7 @@
     "heightMm": 1659,
     "weightKg": 1650,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/mercedes-benz-glb-200.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3490000,
     "offers": [
@@ -11356,7 +11356,7 @@
     "heightMm": 1640,
     "weightKg": 1920,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/mercedes-benz-glc-180.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4690000,
     "offers": [
@@ -11415,7 +11415,7 @@
     "heightMm": 1667,
     "weightKg": 2105,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/mercedes-benz-eqb-250.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2940000,
     "offers": [
@@ -11474,7 +11474,7 @@
     "heightMm": 1510,
     "weightKg": 2355,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/mercedes-benz-eqe-350.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4850000,
     "offers": [
@@ -11533,7 +11533,7 @@
     "heightMm": 1449,
     "weightKg": 1385,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/audi-a3-sportback.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2495000,
     "offers": [
@@ -11592,7 +11592,7 @@
     "heightMm": 1425,
     "weightKg": 1390,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/audi-a3-sedan.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2595000,
     "offers": [
@@ -11651,7 +11651,7 @@
     "heightMm": 1444,
     "weightKg": 1770,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/audi-a5-sedan.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4850000,
     "offers": [
@@ -11710,7 +11710,7 @@
     "heightMm": 1457,
     "weightKg": 1845,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/audi-a6-sedan.jpg",
     "dataSource": "RovArk Katalog",
     "price": 5690000,
     "offers": [
@@ -11769,7 +11769,7 @@
     "heightMm": 1508,
     "weightKg": 1380,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/audi-q2.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2395000,
     "offers": [
@@ -11828,7 +11828,7 @@
     "heightMm": 1616,
     "weightKg": 1570,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/audi-q3.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3190000,
     "offers": [
@@ -11887,7 +11887,7 @@
     "heightMm": 1632,
     "weightKg": 2145,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/audi-q4-e-tron.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3490000,
     "offers": [
@@ -11946,7 +11946,7 @@
     "heightMm": 1662,
     "weightKg": 1880,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/audi-q5.jpg",
     "dataSource": "RovArk Katalog",
     "price": 5490000,
     "offers": [
@@ -12005,7 +12005,7 @@
     "heightMm": 1633,
     "weightKg": 2585,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/audi-q8-e-tron.jpg",
     "dataSource": "RovArk Katalog",
     "price": 6450000,
     "offers": [
@@ -12064,7 +12064,7 @@
     "heightMm": 1555,
     "weightKg": 1850,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/volvo-ex30.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2150000,
     "offers": [
@@ -12123,7 +12123,7 @@
     "heightMm": 1651,
     "weightKg": 2075,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/volvo-ex40.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2950000,
     "offers": [
@@ -12182,7 +12182,7 @@
     "heightMm": 1652,
     "weightKg": 1688,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/volvo-ex40.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3390000,
     "offers": [
@@ -12241,7 +12241,7 @@
     "heightMm": 1658,
     "weightKg": 1915,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/volvo-xc60.jpg",
     "dataSource": "RovArk Katalog",
     "price": 5190000,
     "offers": [
@@ -12300,7 +12300,7 @@
     "heightMm": 1658,
     "weightKg": 2150,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/volvo-xc60.jpg",
     "dataSource": "RovArk Katalog",
     "price": 5890000,
     "offers": [
@@ -12359,7 +12359,7 @@
     "heightMm": 1776,
     "weightKg": 2297,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/volvo-xc90.jpg",
     "dataSource": "RovArk Katalog",
     "price": 7490000,
     "offers": [
@@ -12418,7 +12418,7 @@
     "heightMm": 1431,
     "weightKg": 1775,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/volvo-s60.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4190000,
     "offers": [
@@ -12477,7 +12477,7 @@
     "heightMm": 1440,
     "weightKg": 1895,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/volvo-s90.jpg",
     "dataSource": "RovArk Katalog",
     "price": 5150000,
     "offers": [
@@ -12536,7 +12536,7 @@
     "heightMm": 1379,
     "weightKg": 2250,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/porsche-taycan.jpg",
     "dataSource": "RovArk Katalog",
     "price": 9850000,
     "offers": [
@@ -12595,7 +12595,7 @@
     "heightMm": 1622,
     "weightKg": 2330,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/porsche-macan-electric.jpg",
     "dataSource": "RovArk Katalog",
     "price": 6950000,
     "offers": [
@@ -12654,7 +12654,7 @@
     "heightMm": 1696,
     "weightKg": 2425,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/porsche-cayenne.jpg",
     "dataSource": "RovArk Katalog",
     "price": 11250000,
     "offers": [
@@ -12713,7 +12713,7 @@
     "heightMm": 1302,
     "weightKg": 1520,
     "ncapStars": 5,
-    "imageUrl": "/images/coupe.jpg",
+    "imageUrl": "/images/models/porsche-911.jpg",
     "dataSource": "RovArk Katalog",
     "price": 13900000,
     "offers": [
@@ -12772,7 +12772,7 @@
     "heightMm": 1649,
     "weightKg": 1792,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/land-rover-range-rover-evoque.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3690000,
     "offers": [
@@ -12831,7 +12831,7 @@
     "heightMm": 1727,
     "weightKg": 1948,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/land-rover-discovery-sport.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4850000,
     "offers": [
@@ -12890,7 +12890,7 @@
     "heightMm": 1967,
     "weightKg": 2415,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/land-rover-defender-110.jpg",
     "dataSource": "RovArk Katalog",
     "price": 8650000,
     "offers": [
@@ -12949,7 +12949,7 @@
     "heightMm": 1683,
     "weightKg": 2003,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/land-rover-range-rover-velar.jpg",
     "dataSource": "RovArk Katalog",
     "price": 6450000,
     "offers": [
@@ -13008,7 +13008,7 @@
     "heightMm": 1528,
     "weightKg": 1520,
     "ncapStars": 4,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/jeep-avenger.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1645000,
     "offers": [
@@ -13067,7 +13067,7 @@
     "heightMm": 1667,
     "weightKg": 1420,
     "ncapStars": 4,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/jeep-renegade.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1895000,
     "offers": [
@@ -13126,7 +13126,7 @@
     "heightMm": 1629,
     "weightKg": 1575,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/jeep-compass.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2345000,
     "offers": [
@@ -13185,7 +13185,7 @@
     "heightMm": 1848,
     "weightKg": 2135,
     "ncapStars": 3,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/jeep-wrangler.jpg",
     "dataSource": "RovArk Katalog",
     "price": 6250000,
     "offers": [
@@ -13244,7 +13244,7 @@
     "heightMm": 1432,
     "weightKg": 1335,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/mini-cooper-c.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2290000,
     "offers": [
@@ -13303,7 +13303,7 @@
     "heightMm": 1460,
     "weightKg": 1680,
     "ncapStars": 5,
-    "imageUrl": "/images/hatchback.jpg",
+    "imageUrl": "/images/models/mini-cooper-se.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1895000,
     "offers": [
@@ -13362,7 +13362,7 @@
     "heightMm": 1661,
     "weightKg": 1620,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/mini-countryman-c.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2790000,
     "offers": [
@@ -13421,7 +13421,7 @@
     "heightMm": 1635,
     "weightKg": 2075,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/mini-countryman-c.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2690000,
     "offers": [
@@ -13480,7 +13480,7 @@
     "heightMm": 1532,
     "weightKg": 1545,
     "ncapStars": 5,
-    "imageUrl": "/images/ev.jpg",
+    "imageUrl": "/images/models/alfa-romeo-junior.jpg",
     "dataSource": "RovArk Katalog",
     "price": 1795000,
     "offers": [
@@ -13539,7 +13539,7 @@
     "heightMm": 1601,
     "weightKg": 1600,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/alfa-romeo-tonale.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2595000,
     "offers": [
@@ -13598,7 +13598,7 @@
     "heightMm": 1438,
     "weightKg": 1605,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/alfa-romeo-giulia.jpg",
     "dataSource": "RovArk Katalog",
     "price": 4850000,
     "offers": [
@@ -13657,7 +13657,7 @@
     "heightMm": 1671,
     "weightKg": 1735,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/alfa-romeo-stelvio.jpg",
     "dataSource": "RovArk Katalog",
     "price": 5290000,
     "offers": [
@@ -13716,7 +13716,7 @@
     "heightMm": 1560,
     "weightKg": 1280,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/lexus-lbx.jpg",
     "dataSource": "RovArk Katalog",
     "price": 2490000,
     "offers": [
@@ -13775,7 +13775,7 @@
     "heightMm": 1520,
     "weightKg": 1540,
     "ncapStars": 5,
-    "imageUrl": "/images/crossover.jpg",
+    "imageUrl": "/images/models/lexus-ux-300h.jpg",
     "dataSource": "RovArk Katalog",
     "price": 3190000,
     "offers": [
@@ -13834,7 +13834,7 @@
     "heightMm": 1660,
     "weightKg": 1865,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/lexus-nx-350h.jpg",
     "dataSource": "RovArk Katalog",
     "price": 5150000,
     "offers": [
@@ -13893,7 +13893,7 @@
     "heightMm": 1445,
     "weightKg": 1680,
     "ncapStars": 5,
-    "imageUrl": "/images/exec-sedan.jpg",
+    "imageUrl": "/images/models/lexus-es-300h.jpg",
     "dataSource": "RovArk Katalog",
     "price": 5250000,
     "offers": [
@@ -13952,7 +13952,7 @@
     "heightMm": 1695,
     "weightKg": 2040,
     "ncapStars": 5,
-    "imageUrl": "/images/suv.jpg",
+    "imageUrl": "/images/models/lexus-rx-350h.jpg",
     "dataSource": "RovArk Katalog",
     "price": 7650000,
     "offers": [
